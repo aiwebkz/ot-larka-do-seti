@@ -4,6 +4,8 @@
 
 Тестовое задание №5 «От ларька до торговой сети».
 
+**▶ Играть онлайн: https://aiwebkz.github.io/ot-larka-do-seti/** (GitHub Pages, собирается автоматически при пуше в `main`: `.github/workflows/pages.yml`). Прогресс хранится в вашем браузере.
+
 ![Ларёк и покупатели](docs/screenshots/02-larek-pokupateli.jpg)
 
 ## Запуск
